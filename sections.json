@@ -7,25 +7,10 @@
     "requires": "texas-roadhouse-veterans-day"
   },
   {
-    "id": "seo-lunch",
-    "slug": "texas-roadhouse-lunch-menu",
-    "meta": "Texas Roadhouse lunch menu with typical prices: which locations open for lunch, weekend lunch hours, Early Dine deals and the cheapest meals on the menu."
-  },
-  {
-    "id": "seo-catering",
-    "slug": "texas-roadhouse-catering-menu-prices",
-    "meta": "Texas Roadhouse catering menu with prices: party pans, sides by the quart, desserts, how far ahead to order, and when Family Meals are the cheaper choice."
-  },
-  {
-    "id": "seo-allergens",
-    "slug": "texas-roadhouse-allergens-menu",
-    "meta": "Texas Roadhouse allergen guide: items with milk, egg, wheat, soy, fish or shellfish, plus dairy-free and gluten-friendly picks. Confirm with your server."
-  },
-  {
     "id": "specials-month",
     "slug": "texas-roadhouse-specials",
     "title": "Texas Roadhouse Specials Today: Every Deal, Day by Day",
-    "seo_title": "Texas Roadhouse Specials Today (%%currentmonth%% %%currentyear%%): Every Deal",
+    "seo_title": "Texas Roadhouse Specials Today (%%currentyear%%): Every Deal, Day by Day",
     "replace": [
       [
         "(October 2026)",
@@ -84,46 +69,29 @@
     ]
   },
   {
-    "id": "lunch-hours-fix",
-    "slug": "texas-roadhouse-lunch-menu",
+    "id": "specials-clean-nov30",
+    "slug": "texas-roadhouse-specials",
+    "meta": "Texas Roadhouse specials by day: Early Dine Mon–Thu, Wild West Wednesday, Family Meals, VIP Club rewards, gift card bonuses and the Veterans Day vouchers.",
     "replace": [
       [
-        "6:00 PM</td>",
-        "6:00 PM (Early Dine; most stores open at 3 or 4 PM on weekdays, so no weekday lunch)</td>"
-      ]
-    ]
-  },
-  {
-    "id": "about-honest",
-    "slug": "about",
-    "replace": [
-      [
-        "written and edited by Justin Samuel and published by [Publisher / company name].",
-        "written and edited by Justin Samuel."
+        "<p><strong>Prices last checked:</strong> [trh_updated]  |  <strong>By:</strong> <a href=\"https://texasroadhouseusamenu.com/about/\">Justin Samuel</a>, menu &amp; restaurant deals editor  |  Prices checked against Texas Roadhouse's official site, company earnings reports and recent news coverage.</p>",
+        "<p><strong>By:</strong> <a href=\"https://texasroadhouseusamenu.com/about/\">Justin Samuel</a> (site pen name) {NB}|{NB} Deals checked against Texas Roadhouse's own announcements, earnings reports and dated news coverage.</p>"
       ],
       [
-        "<p>I've spent years reading restaurant menus, writing food reviews and helping people work out what's really worth ordering, especially at steakhouse chains like Texas Roadhouse. The official website doesn't list prices,",
-        "<p>Texas Roadhouse is one of the most popular steakhouse chains in the U.S., but its official website doesn't list prices,"
+        "<strong>Quick answer:</strong> In [trh_updated format=\"F Y\"], the main Texas Roadhouse specials are",
+        "The main Texas Roadhouse specials are"
       ],
       [
-        "written by someone who eats there and pays attention to the details.</p>",
-        "checked against several sources and kept up to date.</p>"
+        "All Texas Roadhouse Specials at a Glance ([trh_updated format=\"F Y\"])",
+        "All Texas Roadhouse Specials at a Glance"
       ],
       [
-        "<h2 id=\"h-my-experience-with-texas-roadhouse\" class=\"wp-block-heading\">My Experience with Texas Roadhouse</h2>",
-        "<h2 id=\"h-my-experience-with-texas-roadhouse\" class=\"wp-block-heading\">What This Site Does Differently</h2>"
+        "For the best value at Texas Roadhouse in [trh_updated format=\"F Y\"], go",
+        "For the best value at Texas Roadhouse, go"
       ],
       [
-        "<p>This guide is built on research and first-hand experience. I visit Texas Roadhouse regularly, explore the full menu, and keep track of price changes, portion sizes, seasonal deals and calories.</p>",
-        "<p>Instead of copying one old menu, every price here is compared across several independent price trackers, including one that samples online-ordering menus at hundreds of Texas Roadhouse restaurants. Calories come from the official Texas Roadhouse nutrition menu, and deals are only listed as confirmed when Texas Roadhouse or a news outlet has announced them.</p>"
-      ],
-      [
-        "<p>I know what Early Dine actually includes, which combos give you the most value, and how to avoid surprises when the check comes.</p>",
-        "<p>Each page also tries to answer the practical question behind a search: what a meal for your family will cost, when Early Dine runs, which days the restaurants are closed, and which deals are real.</p>"
-      ],
-      [
-        "Prices and deals are reviewed monthly against Texas Roadhouse's official website and VIP Club terms, the company's quarterly earnings reports, and recent coverage from trusted food and deals publications. These are combined with my own visits and receipts.</p>",
-        "Prices are compared monthly across independent price trackers and online-ordering menus. Deals are checked against Texas Roadhouse's own announcements and VIP Club terms, the company's quarterly earnings reports, and recent coverage from food and news publications.</p>"
+        "Texas Roadhouse reports Q3 2026 results on November 5, when it usually confirms its fall price change.",
+        "On its November 5, 2026 earnings call, Texas Roadhouse reported Q3 comparable sales up 4.3% and said sales and traffic improved through October."
       ]
     ]
   }

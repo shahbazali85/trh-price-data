@@ -12,6 +12,11 @@ This repo is the data feed for **texasroadhouseusamenu.com** (owner: Shahbaz Ali
 - `src/redirects.json` — 301 redirects (from → to). The plugin only redirects once the target is published, and drops the old URL from the Yoast sitemap.
 - `src/sections.json` + `src/sections/*.html` — replace ONE H2 section (matched by heading text, up to the next H2) on an existing page. Use `requires` = slug that must be live first. Only for small, targeted fixes.
 
+## Data sources (Nov 30, 2026 audit)
+- Official first-party data only for facts: prices = texasroadhouse.com online-ordering menus (src/data/official/), hours = official location pages, calories/allergens/drink list = Texas Roadhouse nutrition + allergen menus on Nutritionix (src/data/official/). Competitor menu sites are never a source.
+- Author is "Justin Samuel", a pen name: always label it as a pen name; never add experience claims, credentials or photos for it.
+- Steak/Ribs/Appetizers pages were merged into the homepage (301s). One full menu lives on the homepage; don't create category or item pages.
+
 ## Price rules
 - Sources legend is in README.md (A–E). Prefer sources that state a method (online-ordering menus, many stores). Ignore delivery-app prices (inflated).
 - `price` = typical U.S. price. `crosschecked` + `verified_on` = today only when 2+ independent sources agree within ~$1. Otherwise `estimate`, and when sources disagree put the low in `price` and the high in `price_max`.

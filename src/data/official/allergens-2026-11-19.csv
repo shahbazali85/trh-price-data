@@ -1,0 +1,101 @@
+# Official Texas Roadhouse allergen data (Nutritionix Special Diets Wizard, "Last Updated: 11/19/2026"), read Nov 30, 2026.
+# Codes: M=milk E=eggs F=fish S=shellfish W=wheat Y=soy (refined soybean oil is excluded by FDA rule). No item listed peanuts, tree nuts or sesame. * = selected stores only.
+section,item,contains
+Starters,Cactus Blossom (and Fire Blossom*),MEFSWY
+Starters,Fried Pickles,MEFSWY
+Starters,Rattlesnake Bites,MEFSWY
+Starters,Tater Skins,MEFSWY
+Starters,Cheese Fries,MEFSWY
+Starters,Boneless Buffalo Wings (hot or mild),MEFSWY
+Starters,Killer Ribs,MEFSWY
+Starters,Twisted Mozzarella,MEFSWY
+Starters,Firecracker Shrimp*,MEFSWY
+Starters,Grilled Shrimp,MFSWY
+Starters,Texas Red Chili (cup or bowl; with or without beans),MWY
+Starters,Baked Potato Soup*,MWY
+Starters,Deviled Eggs*,E
+Salads,House Salad,MEWY
+Salads,Caesar Salad / Chicken Caesar / Salmon Caesar,MEFWY
+Salads,Grilled Chicken Salad,MWY
+Salads,Grilled Salmon Salad,MEFWY
+Salads,Chicken Critter Salad,MEFSWY
+Salads,Steakhouse Filet Salad,MEFWY
+Salads,California Chicken Salad*,MY
+Dressings,Oil & Vinegar,none
+Dressings,Honey Lime*,none
+Dressings,Honey French*,Y
+Dressings,Italian,F
+Dressings,Honey Mustard,E
+Dressings,Thousand Island,E
+Dressings,Ranch,MEY
+Dressings,Bleu Cheese,ME
+Dressings,Caesar,MEF
+Steaks,USDA Choice Sirloin (all sizes),MY
+Steaks,Ft. Worth Ribeye (all sizes),MY
+Steaks,New York Strip (all sizes),MY
+Steaks,Dallas Filet (6 or 8 oz),MY
+Steaks,Bone-In Ribeye,MY
+Steaks,Porterhouse T-Bone,MY
+Steaks,Prime Rib (all sizes),WY
+Steaks,Filet Medallions,MWY
+Steaks,Road Kill,MWY
+Steaks,Steak Kabob,MWY
+Prime rib options,Au Jus,WY
+Prime rib options,Horseradish,none
+Prime rib options,Creamy Horseradish,ME
+Ribs,Fall-off-the-Bone Ribs (half or full slab; sidekick),Y
+Combos,Sirloin/Ribeye/Strip/Filet & Ribs,MY
+Combos,Grilled BBQ Chicken & Ribs or & Sirloin,MY
+Combos,any combo with Grilled Shrimp,MFSWY
+Combos,Chicken Critters & Ribs or & Sirloin,MEFSWY
+Chicken,Grilled BBQ Chicken,MY
+Chicken,Herb Crusted Chicken,MY
+Chicken,California Chicken Dinner*,MY
+Chicken,Chicken Critters,MEFSWY
+Chicken,Country Fried Chicken,MEFSWY
+Chicken,Smothered Chicken,MWY
+Chicken,Portobello Mushroom Chicken*,MWY
+Chicken,Chicken Alfredo Penne*,MWY
+Chicken sauces,Texas Roadhouse BBQ Sauce,none
+Chicken sauces,Honey Mustard,E
+Country dinners,Pulled Pork Dinner,MWY
+Country dinners,Grilled Pork Chops,MWY
+Country dinners,Beef Tips,MWY
+Country dinners,Country Fried Sirloin,MEFSWY
+Gravy,Brown Gravy,WY
+Gravy,Cream Gravy,MW
+Seafood,Grilled Salmon (5 or 8 oz),MFY
+Seafood,Grilled Shrimp Dinner (9 or 12),MFSWY
+Seafood,Fried Catfish*,MEFSWY
+Seafood,Fish & Chips*,MEFSWY
+Seafood,Tartar Sauce,E
+Seafood,Creole Mustard,none
+Burgers & sandwiches,All-American / Bacon / Smokehouse burger,MWY
+Burgers & sandwiches,BBQ Chicken / Mushroom Jack / Pulled Pork sandwich,MWY
+Burgers & sandwiches,Fried Chicken Sandwich*,MEFSWY
+Sides,Baked Potato (plain),none
+Sides,Sweet Potato (plain),none
+Sides,Green Beans,none
+Sides,Applesauce,none
+Sides,Mashed Potatoes,MY
+Sides,Seasoned Corn,MY
+Sides,Fresh Vegetables,MY
+Sides,Steamed Broccoli,MY
+Sides,Sauteed Mushrooms,MY
+Sides,Sauteed Onions,MWY
+Sides,Seasoned Rice,MWY
+Sides,Mac and Cheese,MW
+Sides,Steak Fries,MEFSWY
+Sides,Fresh-Baked Bread (rolls),MWY
+Sides,Whipped / Honey Cinnamon Buttery Spread,MY
+Kids,All-Beef Hot Dog,W
+Kids,Kid's Grilled Chicken,MY
+Kids,Lil' Dillo Steak Bites,MY
+Kids,Ranger Meal - Andy's Steak,MY
+Kids,Ranger Meal - Ranger Rib Basket,Y
+Kids,Mac and Cheese,MW
+Kids,Mini-Cheeseburgers,MWY
+Kids,Jr. Chicken Tenders,MEWY
+Kids,Ranger Meal - Chicken Critters Basket,MEFSWY
+Desserts,Big Ol' Brownie / Granny's Apple Classic / Strawberry Cheesecake,MEWY
+Drinks,Margaritas / soft drinks / tea / lemonade,none
