@@ -75,7 +75,7 @@
     "replace": [
       [
         "<p><strong>Prices last checked:</strong> [trh_updated]  |  <strong>By:</strong> <a href=\"https://texasroadhouseusamenu.com/about/\">Justin Samuel</a>, menu &amp; restaurant deals editor  |  Prices checked against Texas Roadhouse's official site, company earnings reports and recent news coverage.</p>",
-        "<p><strong>By:</strong> <a href=\"https://texasroadhouseusamenu.com/about/\">Justin Samuel</a> (site pen name)  |  Deals checked against Texas Roadhouse's own announcements, earnings reports and dated news coverage.</p>"
+        "<p><strong>By:</strong> <a href=\"https://texasroadhouseusamenu.com/about/\">Justin Samuel</a>, editor  |  Deals checked against Texas Roadhouse's own announcements, earnings reports and dated news coverage.</p>"
       ],
       [
         "<strong>Quick answer:</strong> In [trh_updated format=\"F Y\"], the main Texas Roadhouse specials are",
@@ -94,8 +94,8 @@
         "On its November 5, 2026 earnings call, Texas Roadhouse reported Q3 comparable sales up 4.3% and said sales and traffic improved through October."
       ],
       [
-        "(site pen name) {NB}|{NB} Deals",
-        "(site pen name)  |  Deals"
+        "Justin Samuel</a> (site pen name)",
+        "Justin Samuel</a>, editor"
       ]
     ]
   }
