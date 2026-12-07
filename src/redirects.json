@@ -6,5 +6,6 @@
   {"from": "/texas-roadhouse-christmas/", "to": "/texas-roadhouse-hours/"},
   {"from": "/texas-roadhouse-steak-prices/", "to": "/"},
   {"from": "/texas-roadhouse-ribs-prices/", "to": "/"},
-  {"from": "/texas-roadhouse-appetizers-prices/", "to": "/"}
+  {"from": "/texas-roadhouse-appetizers-prices/", "to": "/"},
+  {"from": "/texas-roadhouse-verified-promo-codes-coupons/", "to": "/texas-roadhouse-specials/"}
 ]

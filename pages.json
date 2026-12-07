@@ -34,17 +34,6 @@
   },
   {
     "type": "page",
-    "slug": "texas-roadhouse-verified-promo-codes-coupons",
-    "title": "Texas Roadhouse Coupons & Promo Codes: What Actually Saves Money",
-    "seo_title": "Texas Roadhouse Coupons: 7 Ways That Actually Save Money",
-    "meta": "No public Texas Roadhouse promo code we could confirm works. These deals do: VIP Club offers, gift card bonuses, Early Dine and Family Meals.",
-    "focus": "texas roadhouse coupons",
-    "status": "publish",
-    "takeover": true,
-    "file": "pages/texas-roadhouse-verified-promo-codes-coupons.html"
-  },
-  {
-    "type": "page",
     "slug": "texas-roadhouse-drink-menu",
     "title": "Texas Roadhouse Drink Menu: Margaritas, Cocktails, Lemonades and Prices",
     "seo_title": "Texas Roadhouse Drink Menu with Prices: Margaritas, Cocktails & Tea",
@@ -118,7 +107,7 @@
     "meta": "Texas Roadhouse kids meals cost about $6.99–$8.99 and Ranger Meals $10.99–$12.99, for ages 12 and under. Full kids menu, sides and kids eat free days.",
     "focus": "texas roadhouse kids menu",
     "category": "Chain Update",
-    "status": "draft",
+    "status": "publish",
     "takeover": false,
     "file": "pages/texas-roadhouse-kids-menu.html"
   },
@@ -156,6 +145,28 @@
     "status": "publish",
     "takeover": false,
     "file": "pages/texas-roadhouse-price-increase.html"
+  },
+  {
+    "type": "page",
+    "slug": "texas-roadhouse-senior-discount",
+    "title": "Does Texas Roadhouse Have a Senior Discount? What Seniors Can Actually Get",
+    "seo_title": "Texas Roadhouse Senior Discount: Is There One? (%%currentyear%%)",
+    "meta": "Texas Roadhouse has no chain-wide senior discount; a few restaurants offer one locally. The cheaper option for seniors is Early Dine, Monday to Thursday.",
+    "focus": "texas roadhouse senior discount",
+    "status": "publish",
+    "takeover": true,
+    "file": "pages/texas-roadhouse-senior-discount.html"
+  },
+  {
+    "type": "page",
+    "slug": "texas-roadhouse-specials",
+    "title": "Texas Roadhouse Specials Today: Every Deal, Day by Day",
+    "seo_title": "Texas Roadhouse Specials Today (%%currentyear%%): Every Deal, Day by Day",
+    "meta": "Texas Roadhouse specials by day: Early Dine Mon–Thu, Wild West Wednesday, Family Packs, VIP Club offers, gift card bonuses and the Veterans Day voucher.",
+    "focus": "texas roadhouse specials",
+    "status": "publish",
+    "takeover": true,
+    "file": "pages/texas-roadhouse-specials.html"
   },
   {
     "type": "post",
