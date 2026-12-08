@@ -1,0 +1,7 @@
+restaurant,url,sun,mon,tue,wed,thu,fri,sat
+# Regular store hours as listed on official texasroadhouse.com location pages, read Dec 8, 2026. None of these pages listed special holiday hours.
+"Louisville (St. Matthews), KY",https://www.texasroadhouse.com/locations/13-louisville2ky,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-10:30 PM,11:00 AM-10:30 PM
+"Orlando (Lee Vista), FL",https://www.texasroadhouse.com/locations/florida/orlando-lee-vista,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
+"Phoenix (West), AZ",https://www.texasroadhouse.com/locations/110-phoenix-waz,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
+"West Dallas, TX",https://www.texasroadhouse.com/locations/west-dallas,11:00 AM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-11:00 PM,11:00 AM-11:00 PM
+"York, PA",https://www.texasroadhouse.com/locations/114-yorkpa,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
