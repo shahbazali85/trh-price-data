@@ -1,0 +1,7 @@
+restaurant,olo_id,dec23_wed,dec24_thu,dec25_fri,dec26_sat,dec31_thu,jan01_fri
+# Business hours from the official texasroadhouse.com online-ordering calendar (/api/olo/restaurants/{id}/calendars?from=20261222&to=20270102), read Dec 9, 2026. CLOSED = no business range listed for that date. Restaurants can still change these before the day.
+"Louisville (St. Matthews), KY",125182,3:00 PM-10:00 PM,11:00 AM-8:00 PM,CLOSED,11:00 AM-10:30 PM,11:00 AM-10:00 PM,11:00 AM-10:30 PM
+"York, PA",125276,3:00 PM-10:00 PM,3:00 PM-10:00 PM,CLOSED,11:00 AM-11:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM
+"Orlando (Lee Vista), FL",125592,3:00 PM-10:00 PM,3:00 PM-10:00 PM,CLOSED,11:00 AM-11:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM
+"West Dallas, TX",295600,4:00 PM-10:00 PM,4:00 PM-10:00 PM,CLOSED,11:00 AM-11:00 PM,4:00 PM-10:00 PM,4:00 PM-11:00 PM
+"Phoenix (West), AZ",127427,3:00 PM-10:00 PM,3:00 PM-10:00 PM,CLOSED,11:00 AM-11:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM
