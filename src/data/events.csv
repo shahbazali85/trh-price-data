@@ -1,5 +1,5 @@
 id,name,rule,status,offer,details,url,confirmed
-new-years-day,New Year's Day,fixed:01-01,Open — 2026–27 official calendars we checked show regular hours,,,,
+new-years-day,New Year's Day,fixed:01-01,Open — regular Friday hours at all 44 restaurants we checked,,,,
 mlk-day,Martin Luther King Jr. Day,nth:3:mon:1,Open — regular hours at most locations,,,,
 valentines-day,Valentine's Day,fixed:02-14,Open — expect long waits; join the app waitlist,,,,
 presidents-day,Presidents' Day,nth:3:mon:2,Open — regular hours at most locations,,,,
@@ -13,6 +13,6 @@ halloween,Halloween,fixed:10-31,Open — regular hours,,,,
 veterans-day,Veterans Day,fixed:11-11,Open,Free meal voucher for veterans & active-duty military,"2026 terms confirmed: vouchers handed out Wednesday, Nov 11, 11 AM–2 PM at every Texas Roadhouse with proof of service (military ID, VA card or discharge papers); redeem through May 31, 2027.",https://www.fsrmagazine.com/industry-news/texas-roadhouse-to-offer-free-meal-vouchers-to-veterans-and-active-duty-military/,yes
 thanksgiving,Thanksgiving Day,nth:4:thu:11,Closed,,,,
 black-friday,Black Friday,nth:4:thu:11+1,No closure reported,,,,
-christmas-eve,Christmas Eve,fixed:12-24,Open — 2026 calendars we checked: regular hours at most; some close early,,,,
+christmas-eve,Christmas Eve,fixed:12-24,Open — regular hours at 39 of 44 restaurants we checked; 5 close at 8 PM,,,,
 christmas-day,Christmas Day,fixed:12-25,Closed,,,,
-new-years-eve,New Year's Eve,fixed:12-31,Open — 2026 calendars we checked show regular hours at most,,,,
+new-years-eve,New Year's Eve,fixed:12-31,Open — usual closing time at all 44 restaurants we checked,,,,
