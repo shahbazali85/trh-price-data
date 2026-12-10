@@ -1,0 +1,7 @@
+# Official texasroadhouse.com online-ordering menus read Dec 10, 2026 (/api/olo/restaurants/{id}/menu, includedisabled=true), ~7 s apart.
+# Purpose: check whether a "2 for $20" / two-person bundle is a standard menu item. Product names searched for: two, 2 for, for 2, for two, feast, bundle, deal, special.
+# Note: online-ordering menus don't include dine-in-only specials (Early Dine is not sold online either), so this only shows it is not a standard menu item.
+restaurant,store_id,categories,two_person_bundle_found,family_packs
+"Louisville (Shively), KY",125209,"Just For Starters; Hand-Cut Steaks; Fall-Off-The-Bone-Ribs; Texas Size Combos; Dockside Favorites; Chicken Specialties; Country Dinners; Salads; Burgers & Sandwiches; Sides & Extras; Kids & Ranger Meals; Beverages; Desserts; Family Packs; Silverware",no,"Chicken Critters 44.99; BBQ Chicken 39.99; Pulled Pork 44.99; Beef Tips 49.99; Sirloins 54.99; Ribs 64.99"
+"Pearland, TX",125501,"same 15 categories",no,not recorded
+"Elk Grove, CA",125345,"same 15 categories",no,not recorded
