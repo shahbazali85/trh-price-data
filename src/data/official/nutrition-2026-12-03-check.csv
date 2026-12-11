@@ -1,0 +1,12 @@
+# Official Texas Roadhouse interactive nutrition menu (nutritionix.com/texas-roadhouse/menu/premium), "Last Updated: 12/03/2026", read Dec 11, 2026.
+# Every non-discontinued item in items.csv with a calorie value was compared to this menu: all matched (no changes). Rows below = items that had no calories before and were filled from this menu.
+# Drinks: every value in drinks-official-2026-11-19.csv was re-read and is unchanged on the 12/03/2026 menu. New section noted: "Kids Beverages" (kids-size): Coca-Cola 70, Diet Coke 0, Dr Pepper 80, Hi-C Fruit Punch 80, Hi-C Orange 90, Minute Maid Lemonade 80, Sprite 70, Blue Crush / Red Raspberry / Wild Strawberry Lemonade 90.
+# Not on the 12/03/2026 nutrition menu: Grilled Chicken Salad (items.csv grilled-chicken-salad keeps no calories). Allergen wizard not re-read (it requires agreeing to a notice; not done by the agent).
+id,official_item,calories
+smothered-chicken,Smothered Chicken with Cream Gravy / with Jack Cheese,330–430
+sauteed-onions,Sauteed Onions (Legendary Sides & Extras),150
+ranger-meal-ranger-rib-basket,Ranger Meal - Ranger Rib Basket,550
+fountain-soft-drink-20-oz,Soft Drinks (Diet Coke 0 … Hi-C Orange 150),0–150
+flavored-lemonade-or-tea-20-oz,Blue Crush / Red Raspberry / Wild Strawberry Lemonade,150
+bottled-water,Dasani Bottled Water,0
+texas-red-chili-bowl,Texas Red Chili Bowl (with beans 430 / no beans 500),430–500

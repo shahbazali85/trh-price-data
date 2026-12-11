@@ -42,7 +42,7 @@ grilled-bbq-chicken,Grilled BBQ Chicken,chicken,16.49,,300,,$15.49–$18.49 at t
 chicken-critters,Chicken Critters,chicken,15.49,,480,,$14.49–$18.49 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 country-fried-chicken,Country Fried Chicken,chicken,16.49,,770,,$14.99–$19.49 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 herb-crusted-chicken,Herb Crusted Chicken,chicken,16.49,,260,,$14.99–$19.49 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
-smothered-chicken,Smothered Chicken,chicken,16.49,,,,$15.49–$19.49 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
+smothered-chicken,Smothered Chicken,chicken,16.49,,330–430,,$15.49–$19.49 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 california-chicken,California Chicken,chicken,17.99,,490,,$17.99–$19.49 at the 2 restaurants we checked,crosschecked,2026-11-25,O,1
 portobello-mushroom-chicken,Portobello Mushroom Chicken,chicken,17.49,,430,,$15.99–$18.99 at the 37 restaurants we checked,crosschecked,2026-12-07,O,1
 chicken-alfredo-penne,Chicken Alfredo Penne,chicken,18.99,,"1,200",,$16.99–$20.99 at the 36 restaurants we checked; at 600+ restaurants; all by spring 2027,crosschecked,2026-12-07,O,1
@@ -76,7 +76,7 @@ seasoned-rice,Seasoned Rice,sides,3.49,,360,,$3.49–$3.99 at the 42 restaurants
 steamed-vegetables,Steamed Vegetables,sides,3.49,,190,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 steamed-broccoli,Steamed Broccoli,sides,3.49,,210,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 green-beans,Green Beans,sides,3.49,,100,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
-sauteed-onions,Sautéed Onions,sides,3.49,,,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
+sauteed-onions,Sautéed Onions,sides,3.49,,150,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 sauteed-mushrooms,Sautéed Mushrooms,sides,3.49,,120,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 applesauce,Applesauce,sides,3.49,,110,,$3.49–$3.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
 mac-and-cheese-side,Mac & Cheese (side),sides,4.48,,380,,$4.48–$4.98 at the 42 restaurants we checked,crosschecked,2026-12-07,O,1
@@ -104,11 +104,11 @@ family-sized-pulled-pork,Family Sized Pulled Pork,family-meals,49.99,,,about 4,$
 family-sized-beef-tips,Family Sized Beef Tips,family-meals,54.99,,,about 4,$49.99–$64.99 at the 31 restaurants we checked,crosschecked,2026-12-07,O,1
 family-sized-ribs,Family Sized Ribs,family-meals,69.99,,,about 4,$64.99–$79.99 at the 35 restaurants we checked,crosschecked,2026-12-07,O,1
 family-sized-8-oz-strips,Family Sized 8 oz Strips,family-meals,69.99,,,about 4,$64.99–$74.99 at the 17 restaurants we checked,crosschecked,2026-12-07,O,1
-fountain-soft-drink-20-oz,Fountain Soft Drink (20 oz),drinks,1.99,,,,$1.99–$2.49 at the 5 restaurants we checked,crosschecked,2026-11-25,O,1
+fountain-soft-drink-20-oz,Fountain Soft Drink (20 oz),drinks,1.99,,0–150,,$1.99–$2.49 at the 5 restaurants we checked,crosschecked,2026-11-25,O,1
 iced-tea-sweet-tea-20-oz,Iced Tea / Sweet Tea (20 oz),drinks,1.99,,0–110,,$1.99–$2.49 at the 7 restaurants we checked,crosschecked,2026-11-25,O,1
 lemonade-20-oz,Lemonade (20 oz),drinks,1.99,,130,,$1.99–$2.49 at the 7 restaurants we checked,crosschecked,2026-11-25,O,1
-flavored-lemonade-or-tea-20-oz,"Flavored Lemonade (Blue Crush, Red Raspberry or Wild Strawberry)",drinks,2.49,,,,,estimate,,B,1
-bottled-water,Bottled Water,drinks,2.99,,,,only one of the restaurants we checked lists it,crosschecked,2026-11-25,O,1
+flavored-lemonade-or-tea-20-oz,"Flavored Lemonade (Blue Crush, Red Raspberry or Wild Strawberry)",drinks,2.49,,150,,,estimate,,B,1
+bottled-water,Bottled Water,drinks,2.99,,0,,only one of the restaurants we checked lists it,estimate,,O,1
 half-gallon-tea-or-lemonade,Half Gallon Tea or Lemonade,drinks,3.49,,,,same price at all 6 restaurants we checked,crosschecked,2026-11-25,O,1
 gallon-tea-or-lemonade,Gallon Tea or Lemonade,drinks,5.99,,,,same price at all 6 restaurants we checked,crosschecked,2026-11-25,O,1
 early-dine-pulled-pork-dinner,Early Dine Pulled Pork Dinner,early-dine,9.99,,890,,Mon–Thu afternoons at most locations,estimate,,"A,C",1
@@ -126,5 +126,5 @@ sangria-margarita,Sangria Margarita,margaritas,9.49,,160–230,,alcohol prices v
 the-legend-margarita,The Legend Margarita,margaritas,9.99,,270,,alcohol prices vary by state,estimate,,"A,B,D",1
 wild-west-wednesday-8-oz-sirloin,Wild West Wednesday 8 oz Sirloin,specials,10.99,14.99,340,,Wednesdays at participating locations; with two sides,estimate,,"F,G",
 family-sized-sirloins,Family Sized Sirloins,family-meals,59.99,,,,$54.99–$69.99 at the 34 restaurants we checked,crosschecked,2026-12-07,O,
-ranger-meal-ranger-rib-basket,Ranger Meal – Ranger Rib Basket,kids,12.99,,,,$11.99–$13.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,
-texas-red-chili-bowl,Texas Red Chili (bowl),appetizers,4.99,,,,$4.99–$5.99 at the 7 restaurants we checked,crosschecked,2026-11-25,O,
+ranger-meal-ranger-rib-basket,Ranger Meal – Ranger Rib Basket,kids,12.99,,550,,$11.99–$13.99 at the 42 restaurants we checked,crosschecked,2026-12-07,O,
+texas-red-chili-bowl,Texas Red Chili (bowl),appetizers,4.99,,430–500,,$4.99–$5.99 at the 7 restaurants we checked,crosschecked,2026-11-25,O,
