@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TRH Price Engine
  * Description: One place for every price, calorie count, holiday date and event on the site. Edit a Google Sheet (or upload a CSV) and every page updates itself — no copy-paste. Adds shortcodes, auto holiday dates, Yoast variables, Menu JSON-LD and honest "last updated" dates.
- * Version: 1.8.1
+ * Version: 1.8.2
  * Author: Desire Web Solution
  * Requires PHP: 7.4
  * License: GPLv2 or later
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TRHPE_VERSION', '1.8.1' );
+define( 'TRHPE_VERSION', '1.8.2' );
 define( 'TRHPE_OPT_ITEMS', 'trhpe_items' );
 define( 'TRHPE_OPT_META', 'trhpe_meta' );
 define( 'TRHPE_OPT_HOLIDAYS', 'trhpe_holidays' );
@@ -1479,6 +1479,58 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_deregister_style( $h );
 	wp_enqueue_style( 'trhpe-fonts', 'https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:ital,wght@0,400;0,700;1,400&display=optional', array(), null );
 }, 100 );
+
+/* 11c. About page: Person schema for the editor, with the same @id Yoast uses for him site-wide. */
+add_filter( 'wpseo_schema_graph', function ( $graph, $context ) {
+	try {
+		if ( ! is_page( 'about' ) || ! function_exists( 'YoastSEO' ) ) {
+			return $graph;
+		}
+		$user = get_user_by( 'slug', 'justin' );
+		if ( ! $user ) {
+			return $graph;
+		}
+		$pid = YoastSEO()->helpers->schema->id->get_user_schema_id( $user->ID, $context );
+		$has = false;
+		foreach ( $graph as $i => $node ) {
+			$types = isset( $node['@type'] ) ? (array) $node['@type'] : array();
+			if ( isset( $node['@id'] ) && $node['@id'] === $pid ) {
+				$has = true;
+			}
+			if ( in_array( 'WebPage', $types, true ) ) {
+				$graph[ $i ]['@type']      = array( 'WebPage', 'AboutPage' );
+				$graph[ $i ]['about']      = array( '@id' => $pid );
+				$graph[ $i ]['mainEntity'] = array( '@id' => $pid );
+			}
+		}
+		if ( ! $has ) {
+			$same = array( home_url( '/about/' ) );
+			foreach ( array( 'instagram', 'linkedin', 'pinterest', 'twitter', 'facebook', 'youtube' ) as $k ) {
+				$v = trim( (string) get_user_meta( $user->ID, $k, true ) );
+				if ( '' === $v ) {
+					continue;
+				}
+				if ( 'twitter' === $k && 0 !== strpos( $v, 'http' ) ) {
+					$v = 'https://x.com/' . ltrim( $v, '@' );
+				}
+				$same[] = esc_url_raw( $v );
+			}
+			$graph[] = array(
+				'@type'       => 'Person',
+				'@id'         => $pid,
+				'name'        => $user->display_name,
+				'description' => get_the_author_meta( 'description', $user->ID ),
+				'jobTitle'    => 'Editor',
+				'url'         => get_author_posts_url( $user->ID ),
+				'image'       => array( '@type' => 'ImageObject', 'url' => get_avatar_url( $user->ID, array( 'size' => 96 ) ), 'caption' => $user->display_name ),
+				'sameAs'      => array_values( array_unique( $same ) ),
+			);
+		}
+	} catch ( \Throwable $e ) {
+		return $graph;
+	}
+	return $graph;
+}, 20, 2 );
 
 /* 11b. LCP: preload the featured image that GeneratePress shows above the title. */
 add_action( 'wp_head', function () {
