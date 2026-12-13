@@ -43,3 +43,10 @@ This repo is the data feed for **texasroadhouseusamenu.com** (owner: Shahbaz Ali
 
 ## Commit
 Commit as Claude with the session attribution lines, push to `main`, then verify with WebFetch of the raw URL.
+
+## Recovery freeze (Dec 13, 2026 — after the Dec 8 spam update)
+- No new pages, no slug changes, no title rewrites. Page edits only to fix a clear factual error, batched at most once a week.
+- Data checks can run daily, but don't rebuild/publish pages just to change dates. One date signal per page (the badge); no "re-checked <date>" lines in body text.
+- Never show prices that come from other menu sites. Alcohol prices aren't shown (no official source).
+- Site identity: "Roadhouse Price Guide" (unofficial). Never link the brand's official social accounts as if they were ours; Menu/Offer JSON-LD stays off.
+- Do not click "Request indexing" in Search Console (owner does it).
