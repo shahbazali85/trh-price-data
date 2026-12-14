@@ -1604,6 +1604,14 @@ foreach ( array( 'wpseo_opengraph_image', 'wpseo_twitter_image' ) as $trhpe_img_
 		return ( is_string( $url ) && false !== strpos( $url, 'gravatar.com' ) ) ? '' : $url;
 	} );
 }
+add_filter( 'wpseo_frontend_presenter_classes', function ( $classes ) {
+	if ( ! is_author() || ! is_array( $classes ) ) {
+		return $classes;
+	}
+	return array_values( array_filter( $classes, function ( $c ) {
+		return false === strpos( (string) $c, 'Open_Graph\\Image_Presenter' ) && false === strpos( (string) $c, 'Twitter\\Image_Presenter' );
+	} ) );
+} );
 add_filter( 'get_avatar', function ( $avatar, $id_or_email ) {
 	if ( is_admin() ) {
 		return $avatar;
