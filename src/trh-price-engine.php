@@ -1589,6 +1589,9 @@ add_filter( 'pre_get_avatar_data', function ( $args, $id_or_email ) {
 		$uid = (int) $id_or_email->post_author;
 	} elseif ( $id_or_email instanceof WP_Comment ) {
 		$uid = (int) $id_or_email->user_id;
+	} elseif ( is_string( $id_or_email ) && is_email( $id_or_email ) ) {
+		$u   = get_user_by( 'email', $id_or_email );
+		$uid = $u ? (int) $u->ID : 0;
 	}
 	if ( $uid && user_can( $uid, 'edit_posts' ) ) {
 		$args['url']          = false;
