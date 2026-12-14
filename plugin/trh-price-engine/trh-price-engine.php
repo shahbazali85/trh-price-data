@@ -1599,6 +1599,11 @@ add_filter( 'pre_get_avatar_data', function ( $args, $id_or_email ) {
 	}
 	return $args;
 }, 10, 2 );
+foreach ( array( 'wpseo_opengraph_image', 'wpseo_twitter_image' ) as $trhpe_img_f ) {
+	add_filter( $trhpe_img_f, function ( $url ) {
+		return ( is_string( $url ) && false !== strpos( $url, 'gravatar.com' ) ) ? '' : $url;
+	} );
+}
 add_filter( 'get_avatar', function ( $avatar, $id_or_email ) {
 	if ( is_admin() ) {
 		return $avatar;
