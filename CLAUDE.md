@@ -46,6 +46,7 @@ Commit as Claude with the session attribution lines, push to `main`, then verify
 
 ## Recovery freeze (Dec 13, 2026 — after the Dec 8 spam update)
 - No new pages, no slug changes, no title rewrites. Page edits only to fix a clear factual error, batched at most once a week.
+- Dec 14, 2026 owner decision (stricter, overrides the line above): daily runs are READ AND REPORT ONLY — no publishing, no edits, no price/badge/title changes, no Sync now. A factual-fix batch (max one a week) and the Dec 20–22 holiday-hours update each need a separate live owner approval. Phase 2 data stays offline until ~2 weeks after the December core update ends. See src/WORKLOG.md 'READ-AND-REPORT FREEZE'.
 - Data checks can run daily, but don't rebuild/publish pages just to change dates. One date signal per page (the badge); no "re-checked <date>" lines in body text.
 - Never show prices that come from other menu sites. Alcohol prices aren't shown (no official source).
 - Site identity: "Roadhouse Price Guide" (unofficial). Never link the brand's official social accounts as if they were ours; Menu/Offer JSON-LD stays off.
