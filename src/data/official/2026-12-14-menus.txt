@@ -1,0 +1,132 @@
+# Official texasroadhouse.com online-ordering menus (product.cost), read Dec 14, 2026 via /api/olo/restaurants/{id}/menu?nomnom=add-restaurant-to-menu&includedisabled=true, ~7 s apart, no block.
+# Stores (store id): Camden DE (125394, 4568 S. Dupont Highway); Lincoln NE (125470, 6301 Apple's Way); Billings MT (125316, 1824 King Avenue West); Fargo ND (125399, 4971 13th Avenue South); Sioux Falls SD (125395, 4307 W. Empire Place); Wichita (West Kellogg) KS (125343, 6707 W. Kellogg Drive)
+# Chosen from Google Trends 'texas roadhouse menu' (US, 12 months) states with interest not yet in the basket: DE 70, NE 48, MT 47, ND 46, SD 46, KS 40.
+# Format: category|item|DE,NE,MT,ND,SD,KS   (0 = priced by size/option, not a menu-level price; - = not on that menu)
+Just For Starters|Cactus Blossom|8.99,0,9.99,8.99,8.99,0
+Just For Starters|Fried Pickles|7.99,7.99,8.99,7.99,7.99,7.99
+Just For Starters|Rattlesnake Bites|8.99,8.99,9.99,8.99,8.99,8.49
+Just For Starters|Tater Skins|9.99,9.99,9.99,9.99,9.99,9.49
+Just For Starters|Grilled Shrimp Appetizer|7.99,7.99,7.99,7.99,7.99,7.99
+Just For Starters|Boneless Buffalo Wings|11.99,11.99,11.99,11.99,11.99,11.49
+Just For Starters|Combo Appetizer|13.99,13.99,13.99,13.99,13.99,13.99
+Just For Starters|Twisted Mozzarella|8.49,8.49,8.99,8.49,8.49,7.99
+Just For Starters|Cheese Fries|10.99,10.99,10.99,10.99,10.99,10.99
+Just For Starters|Killer Ribs|13.49,13.49,13.49,13.49,13.49,12.99
+Just For Starters|Texas Red Chili|0,0,0,0,0,0
+Hand-Cut Steaks|Hand-Cut Sirloin|0,0,0,0,0,0
+Hand-Cut Steaks|New York Strip|0,0,0,0,0,-
+Hand-Cut Steaks|Dallas Filet|0,0,0,0,0,0
+Hand-Cut Steaks|Ft. Worth Ribeye|0,0,0,0,0,0
+Hand-Cut Steaks|Bone-In Ribeye|32.99,32.99,35.99,32.99,32.99,30.99
+Hand-Cut Steaks|Road Kill|14.49,14.99,15.99,14.99,14.99,14.49
+Hand-Cut Steaks|Steak Kabob|15.99,15.99,16.99,15.99,15.99,15.99
+Hand-Cut Steaks|Prime Rib|0,0,0,0,0,0
+Hand-Cut Steaks|Filet Medallions|24.99,24.99,26.99,24.99,24.99,23.99
+Hand-Cut Steaks|Porterhouse T-Bone|35.99,35.99,38.49,35.99,35.99,34.99
+Hand-Cut Steaks|Kansas City Strip|-,-,-,-,-,0
+Fall-Off-The-Bone-Ribs|1/2 Slab Ribs|19.99,19.99,20.49,19.99,19.99,18.99
+Fall-Off-The-Bone-Ribs|Full Slab Ribs|25.99,25.99,26.49,25.99,25.99,24.99
+Fall-Off-The-Bone-Ribs|Grilled BBQ Chicken & Ribs|23.49,23.49,23.99,23.49,23.49,21.99
+Fall-Off-The-Bone-Ribs|Chicken Critters & Ribs|19.49,19.49,19.99,19.49,19.49,18.49
+Fall-Off-The-Bone-Ribs|Sirloin & Ribs|0,0,0,0,0,0
+Fall-Off-The-Bone-Ribs|Filet 6oz & Ribs|31.99,31.99,32.99,31.99,31.99,29.99
+Fall-Off-The-Bone-Ribs|Ribeye 12oz & Ribs|33.49,33.99,35.49,33.99,33.99,31.99
+Texas Size Combos|Grilled BBQ Chicken & Ribs|23.49,23.49,23.99,23.49,23.49,21.99
+Texas Size Combos|Grilled BBQ Chicken & Sirloin 6oz|24.49,24.49,25.99,24.49,24.49,22.99
+Texas Size Combos|Chicken Critters & Ribs|19.49,19.49,19.99,19.49,19.49,18.49
+Texas Size Combos|Chicken Critters & Sirloin 6oz|20.99,21.49,21.99,21.49,21.49,19.99
+Texas Size Combos|Sirloin & Ribs|0,0,0,0,0,0
+Texas Size Combos|Sirloin & Grilled Shrimp|0,0,0,0,0,0
+Texas Size Combos|Ribeye 12oz & Ribs|33.49,33.99,35.49,33.99,33.99,31.99
+Texas Size Combos|Ribeye 12oz & Grilled Shrimp|31.49,31.99,33.49,31.99,31.99,29.99
+Texas Size Combos|Filet 6oz & Ribs|31.99,31.99,32.99,31.99,31.99,29.99
+Texas Size Combos|Filet 6oz & Grilled Shrimp|30.49,30.49,31.99,30.49,30.49,28.99
+Texas Size Combos|Strip 12oz & Grilled Shrimp|31.49,31.99,-,31.99,31.99,29.99
+Texas Size Combos|Strip 12oz & Ribs|33.49,33.99,-,33.99,33.99,31.99
+Dockside Favorites|Grilled Salmon|0,0,0,0,0,0
+Dockside Favorites|Fried Catfish|0,0,0,-,-,0
+Dockside Favorites|Grilled Shrimp 9PC|17.99,17.99,18.99,17.99,17.99,17.99
+Dockside Favorites|Grilled Shrimp 12PC|20.99,20.99,21.99,20.99,20.99,20.99
+Dockside Favorites|Sirloin & Grilled Shrimp|0,0,0,0,0,0
+Dockside Favorites|Ribeye 12oz & Grilled Shrimp|31.49,31.99,33.49,31.99,31.99,29.99
+Dockside Favorites|Filet 6oz & Grilled Shrimp|30.49,30.49,31.99,30.49,30.49,28.99
+Dockside Favorites|Roadhouse Fish Fry|-,-,-,16.99,16.99,-
+Chicken Specialties|Country Fried Chicken|16.49,16.99,17.49,16.99,16.99,15.99
+Chicken Specialties|Chicken Critters|15.49,15.99,16.49,15.99,15.99,14.99
+Chicken Specialties|Smothered Chicken|16.49,16.99,17.49,16.99,16.99,15.99
+Chicken Specialties|Herb Crusted Chicken|16.49,16.99,17.49,16.99,16.99,15.99
+Chicken Specialties|Grilled BBQ Chicken|0,0,0,0,0,0
+Chicken Specialties|Portobello Mushroom Chicken|17.49,17.99,18.49,17.99,17.99,16.99
+Chicken Specialties|Chicken Alfredo Penne|-,18.99,19.99,18.99,18.99,17.99
+Country Dinners|Grilled Pork Chops|0,0,0,0,0,0
+Country Dinners|Pulled Pork Dinner|15.49,15.99,16.49,15.99,15.99,14.99
+Country Dinners|Country Fried Sirloin|17.49,17.99,18.49,17.99,17.99,16.99
+Country Dinners|Beef Tips|17.49,17.99,18.49,17.99,17.99,16.99
+Country Dinners|Country Vegetable Plate|12.99,13.49,13.49,13.49,13.49,12.49
+Salads|Grilled Chicken Salad|15.49,15.49,16.49,15.49,15.49,14.99
+Salads|Grilled Salmon Salad|16.99,17.49,18.49,17.49,17.49,16.99
+Salads|Chicken Caesar Salad|15.49,15.49,16.49,15.49,15.49,14.99
+Salads|Salmon Caesar Salad|16.99,17.49,18.49,17.49,17.49,16.99
+Salads|Chicken Critter Salad|15.49,15.49,16.99,15.49,15.49,14.99
+Salads|Steakhouse Filet Salad|19.99,19.99,20.99,19.99,19.99,18.99
+Salads|House Salad|4.99,4.99,4.99,4.99,4.99,4.99
+Salads|Caesar Salad|4.99,4.99,4.99,4.99,4.99,4.99
+Burgers & Sandwiches|All-American Cheeseburger|0,0,0,0,0,0
+Burgers & Sandwiches|Bacon Cheeseburger|13.99,13.99,14.99,13.99,13.99,13.49
+Burgers & Sandwiches|Smokehouse Burger|14.49,14.49,15.99,14.49,14.49,13.99
+Burgers & Sandwiches|Pulled Pork Sandwich|13.49,13.49,14.99,13.49,13.49,12.99
+Burgers & Sandwiches|BBQ Chicken Sandwich|0,-,0,-,-,-
+Burgers & Sandwiches|Mushroom Jack Chicken Sandwich|14.49,-,15.49,-,-,-
+Burgers & Sandwiches|Grilled or Fried Chicken Sandwich|-,0,-,0,0,0
+Sides & Extras|Extra Fresh-Baked Bread|0,0,0,0,0,0
+Sides & Extras|Baked Potato|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Sweet Potato|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Steak Fries|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Mashed Potatoes|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Green Beans|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Seasoned Corn|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Mac & Cheese|4.48,4.48,4.48,4.48,4.48,4.48
+Sides & Extras|House Salad|4.99,4.99,4.99,4.99,4.99,4.99
+Sides & Extras|Caesar Salad|4.99,4.99,4.99,4.99,4.99,4.99
+Sides & Extras|Seasoned Rice|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Sauteed Mushrooms|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Sauteed Onions|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Steamed Broccoli|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Steamed Vegetables|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Texas Red Chili|3.99,3.99,3.99,3.99,3.99,3.99
+Sides & Extras|Applesauce|3.49,3.49,3.49,3.49,3.49,3.49
+Sides & Extras|Sidekick of Ribs|9.99,9.99,9.99,9.99,9.99,9.99
+Sides & Extras|Grilled Shrimp Sidekick|7.99,7.99,7.99,7.99,7.99,7.99
+Sides & Extras|Extra Honey Cinnamon Buttery Spread|1.99,1.99,1.99,1.99,1.99,-
+Kids & Ranger Meals|Mini-Cheeseburgers|0,0,0,0,0,0
+Kids & Ranger Meals|Jr. Chicken Tenders|7.49,7.49,7.99,7.49,7.49,7.49
+Kids & Ranger Meals|Grilled Chicken|7.49,7.49,7.99,7.49,7.49,7.49
+Kids & Ranger Meals|Lil' Dillo Steak Bites|8.49,8.49,8.99,8.49,8.49,8.49
+Kids & Ranger Meals|Macaroni and Cheese|6.49,6.49,6.99,6.49,6.49,6.49
+Kids & Ranger Meals|All-Beef Hot Dog|0,0,0,0,0,0
+Kids & Ranger Meals|Ranger Meal - Chicken Critters Basket|10.99,10.99,10.99,10.99,10.99,10.99
+Kids & Ranger Meals|Ranger Meal - Andy's Steak|11.99,11.99,12.99,11.99,11.99,11.99
+Kids & Ranger Meals|Ranger Meal - Ranger Rib Basket|12.99,12.99,12.99,12.99,12.99,12.49
+Beverages|20oz Fountain Drinks|0,0,0,0,-,0
+Beverages|20 oz Lemonade|0,0,0,0,0,0
+Beverages|20 oz Iced Tea|0,0,0,0,0,0
+Beverages|20 oz Sweet Tea|0,0,0,0,0,0
+Beverages|Half Gallon of Iced Tea or Lemonade|0,0,0,0,0,0
+Beverages|Gallon of Iced Tea or Lemonade|0,0,0,0,0,-
+Beverages|Mix & Match Tea or Lemonade|0,0,0,0,0,-
+Beverages|Red Bull|-,0,-,-,-,-
+Beverages|Bottled Water|-,-,-,2.99,-,-
+Beverages|32oz Drinks|-,-,-,-,0,0
+Desserts|Granny's Apple Classic|8.99,8.99,8.99,8.99,8.99,8.49
+Desserts|Strawberry Cheesecake|8.99,8.99,8.99,8.99,8.99,8.49
+Desserts|Big Ol' Brownie|8.99,8.99,8.99,8.99,8.99,8.49
+Family Packs|Family Sized Cheeseburgers|39.99,-,-,-,-,39.99
+Family Packs|Family Sized Chicken Critters|49.99,49.99,49.99,49.99,49.99,44.99
+Family Packs|Family Sized BBQ Chicken|44.99,44.99,44.99,44.99,44.99,39.99
+Family Packs|Family Sized Beef Tips|54.99,54.99,54.99,54.99,54.99,49.99
+Family Packs|Family Sized Sirloins|59.99,59.99,59.99,59.99,59.99,54.99
+Family Packs|Family Sized Ribs|69.99,69.99,69.99,69.99,69.99,64.99
+Family Packs|Family Sized Pork Chops|49.99,49.99,-,49.99,49.99,39.99
+Family Packs|Family Sized Grilled Chicken Salad|44.99,44.99,-,-,-,39.99
+Family Packs|Family Sized Pulled Pork|-,49.99,49.99,49.99,49.99,44.99
+Family Packs|Family Sized 8oz Strips|-,69.99,-,69.99,69.99,64.99
