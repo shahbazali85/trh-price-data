@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TRH Price Engine
  * Description: One place for every price, calorie count, holiday date and event on the site. Edit a Google Sheet (or upload a CSV) and every page updates itself — no copy-paste. Adds shortcodes, auto holiday dates, Yoast variables, Menu JSON-LD and honest "last updated" dates.
- * Version: 1.8.2
+ * Version: 1.8.3
  * Author: Desire Web Solution
  * Requires PHP: 7.4
  * License: GPLv2 or later
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TRHPE_VERSION', '1.8.2' );
+define( 'TRHPE_VERSION', '1.8.3' );
 define( 'TRHPE_OPT_ITEMS', 'trhpe_items' );
 define( 'TRHPE_OPT_META', 'trhpe_meta' );
 define( 'TRHPE_OPT_HOLIDAYS', 'trhpe_holidays' );
@@ -627,16 +627,52 @@ add_shortcode( 'trh_print', function ( $atts ) {
 	return '<p class="trh-print-wrap google-anno-skip"><button type="button" class="trh-print" onclick="window.print()">' . esc_html( $a['label'] ) . '</button></p>';
 } );
 
+/** "Nov 25 – Dec 14, 2026" (or one date) from the verified_on dates of the crosschecked items a page references. */
+function trhpe_page_check_range( $content ) {
+	$items = trhpe_items();
+	$ids   = array();
+	$cats  = array();
+	if ( preg_match_all( '/\[trh_(?:table|price|range|sum)\b([^\]]*)\]/', (string) $content, $m ) ) {
+		foreach ( $m[1] as $attr ) {
+			if ( preg_match( '/\bids?="([^"]*)"/', $attr, $a ) ) {
+				foreach ( explode( ',', $a[1] ) as $i ) {
+					$ids[] = sanitize_title( trim( $i ) );
+				}
+			}
+			if ( preg_match( '/\bcategory="([^"]*)"/', $attr, $c ) ) {
+				foreach ( explode( ',', $c[1] ) as $k ) {
+					$cats[] = sanitize_title( trim( $k ) );
+				}
+			}
+		}
+	}
+	$dates = array();
+	foreach ( $items as $id => $it ) {
+		$hit = in_array( $id, $ids, true ) || ( isset( $it['category'] ) && in_array( $it['category'], $cats, true ) );
+		if ( $hit && isset( $it['status'] ) && 'crosschecked' === $it['status'] && ! empty( $it['verified_on'] ) && preg_match( '/^\d{4}-\d{2}-\d{2}$/', $it['verified_on'] ) ) {
+			$dates[] = $it['verified_on'];
+		}
+	}
+	if ( ! $dates ) {
+		return ''; // No official check date for this page's prices: show no date rather than a borrowed one.
+	}
+	$lo = strtotime( min( $dates ) . ' 12:00:00' );
+	$hi = strtotime( max( $dates ) . ' 12:00:00' );
+	if ( $lo === $hi ) {
+		return wp_date( 'M j, Y', $hi );
+	}
+	return ( wp_date( 'Y', $lo ) === wp_date( 'Y', $hi ) ? wp_date( 'M j', $lo ) : wp_date( 'M j, Y', $lo ) ) . ' – ' . wp_date( 'M j, Y', $hi );
+}
+
 /** [trh_badge] — "✓ Prices checked Oct 17, 2026" pill for the top of a page. */
 add_shortcode( 'trh_badge', function () {
 	$post   = get_post();
 	$prices = $post && preg_match( '/\[trh_(table|price|range)\b/', $post->post_content );
 	if ( $prices ) {
 		// One honest date signal: the date prices were really checked (meta.json), never the page's modified date.
-		$meta = trhpe_meta();
-		$vd   = $meta['last_verified'] ? $meta['last_verified'] : $meta['last_import'];
-		$pc   = $vd ? wp_date( 'M j, Y', strtotime( $vd . ' 12:00:00' ) ) : '';
-		$text = $pc ? 'Independent guide · prices checked ' . $pc . ' · may vary by location' : 'Independent guide · ' . trhpe_checked_line();
+		// The real check dates of the official prices this page shows: oldest – newest verified_on of the referenced items.
+		$pc   = trhpe_page_check_range( $post->post_content );
+		$text = $pc ? 'Independent guide · prices checked ' . $pc . ' · may vary by location' : 'Independent guide · not affiliated with Texas Roadhouse';
 	} else {
 		$text = 'Independent guide · not affiliated with Texas Roadhouse';
 	}
@@ -1480,57 +1516,93 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'trhpe-fonts', 'https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:ital,wght@0,400;0,700;1,400&display=optional', array(), null );
 }, 100 );
 
-/* 11c. About page: Person schema for the editor, with the same @id Yoast uses for him site-wide. */
+/* 11c. Schema: the site is edited by the Roadhouse Price Guide Editorial Team (an Organization). No Person nodes anywhere;
+ *      every author/publisher reference points to the Organization. About page = AboutPage about that Organization. */
 add_filter( 'wpseo_schema_graph', function ( $graph, $context ) {
 	try {
-		if ( ! is_page( 'about' ) || ! function_exists( 'YoastSEO' ) ) {
+		if ( ! is_array( $graph ) ) {
 			return $graph;
 		}
-		$user = get_user_by( 'slug', 'justin' );
-		if ( ! $user ) {
-			return $graph;
-		}
-		$pid = YoastSEO()->helpers->schema->id->get_user_schema_id( $user->ID, $context );
-		$has = false;
-		foreach ( $graph as $i => $node ) {
+		$org_id = home_url( '/#organization' );
+		$org    = array(
+			'@type'         => 'Organization',
+			'@id'           => $org_id,
+			'name'          => 'Roadhouse Price Guide',
+			'alternateName' => 'Roadhouse Price Guide Editorial Team',
+			'url'           => home_url( '/' ),
+			'description'   => 'Independent, unofficial guide to Texas Roadhouse prices, deals and hours. Not affiliated with Texas Roadhouse, Inc.',
+		);
+		$ref    = array( '@id' => $org_id );
+		$out    = array();
+		$has    = false;
+		foreach ( $graph as $node ) {
 			$types = isset( $node['@type'] ) ? (array) $node['@type'] : array();
-			if ( isset( $node['@id'] ) && $node['@id'] === $pid ) {
-				$has = true;
+			if ( in_array( 'Person', $types, true ) ) {
+				continue;
 			}
-			if ( in_array( 'WebPage', $types, true ) ) {
-				$graph[ $i ]['@type']      = array( 'WebPage', 'AboutPage' );
-				$graph[ $i ]['about']      = array( '@id' => $pid );
-				$graph[ $i ]['mainEntity'] = array( '@id' => $pid );
+			if ( isset( $node['@id'] ) && $node['@id'] === $org_id ) {
+				$node = array_merge( $node, $org );
+				$has  = true;
 			}
+			foreach ( array( 'author', 'creator', 'publisher' ) as $k ) {
+				if ( isset( $node[ $k ] ) ) {
+					$node[ $k ] = $ref;
+				}
+			}
+			if ( in_array( 'ProfilePage', $types, true ) ) {
+				$node['mainEntity'] = $ref;
+			}
+			if ( in_array( 'WebSite', $types, true ) ) {
+				$node['publisher'] = $ref;
+			}
+			if ( in_array( 'Article', $types, true ) || in_array( 'BlogPosting', $types, true ) ) {
+				$node['author']    = $ref;
+				$node['publisher'] = $ref;
+			}
+			if ( is_page( 'about' ) && in_array( 'WebPage', $types, true ) ) {
+				$node['@type']      = array( 'WebPage', 'AboutPage' );
+				$node['about']      = $ref;
+				$node['mainEntity'] = $ref;
+			}
+			$out[] = $node;
 		}
 		if ( ! $has ) {
-			$same = array( home_url( '/about/' ) );
-			foreach ( array( 'instagram', 'linkedin', 'pinterest', 'twitter', 'facebook', 'youtube' ) as $k ) {
-				$v = trim( (string) get_user_meta( $user->ID, $k, true ) );
-				if ( '' === $v ) {
-					continue;
-				}
-				if ( 'twitter' === $k && 0 !== strpos( $v, 'http' ) ) {
-					$v = 'https://x.com/' . ltrim( $v, '@' );
-				}
-				$same[] = esc_url_raw( $v );
-			}
-			$graph[] = array(
-				'@type'       => 'Person',
-				'@id'         => $pid,
-				'name'        => $user->display_name,
-				'description' => get_the_author_meta( 'description', $user->ID ),
-				'jobTitle'    => 'Editor',
-				'url'         => get_author_posts_url( $user->ID ),
-				'image'       => array( '@type' => 'ImageObject', 'url' => get_avatar_url( $user->ID, array( 'size' => 96 ) ), 'caption' => $user->display_name ),
-				'sameAs'      => array_values( array_unique( $same ) ),
-			);
+			$out[] = $org;
 		}
+		return array_values( $out );
 	} catch ( \Throwable $e ) {
 		return $graph;
 	}
-	return $graph;
-}, 20, 2 );
+}, 99, 2 );
+
+/* 11d. No personal photo for the site account on public pages (the site is run by an editorial team). */
+add_filter( 'pre_get_avatar_data', function ( $args, $id_or_email ) {
+	if ( is_admin() ) {
+		return $args;
+	}
+	$uid = 0;
+	if ( is_numeric( $id_or_email ) ) {
+		$uid = (int) $id_or_email;
+	} elseif ( $id_or_email instanceof WP_User ) {
+		$uid = (int) $id_or_email->ID;
+	} elseif ( $id_or_email instanceof WP_Post ) {
+		$uid = (int) $id_or_email->post_author;
+	} elseif ( $id_or_email instanceof WP_Comment ) {
+		$uid = (int) $id_or_email->user_id;
+	}
+	if ( $uid && user_can( $uid, 'edit_posts' ) ) {
+		$args['url']          = false;
+		$args['found_avatar'] = false;
+	}
+	return $args;
+}, 10, 2 );
+add_filter( 'get_avatar', function ( $avatar, $id_or_email ) {
+	if ( is_admin() ) {
+		return $avatar;
+	}
+	$data = get_avatar_data( $id_or_email );
+	return empty( $data['url'] ) ? '' : $avatar;
+}, 10, 2 );
 
 /* 11b. LCP: preload the featured image that GeneratePress shows above the title. */
 add_action( 'wp_head', function () {

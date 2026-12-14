@@ -14,7 +14,7 @@ This repo is the data feed for **texasroadhouseusamenu.com** (owner: Shahbaz Ali
 
 ## Data sources (Nov 30, 2026 audit)
 - Official first-party data only for facts: prices = texasroadhouse.com online-ordering menus (src/data/official/), hours = official location pages, calories/allergens/drink list = Texas Roadhouse nutrition + allergen menus on Nutritionix (src/data/official/). Competitor menu sites are never a source.
-- Author is Justin Samuel, the site's real editor (owner confirmed Nov 30, 2026). Use his name in bylines; never invent experience claims or credentials for him beyond what the owner states.
+- The site is edited by the Roadhouse Price Guide Editorial Team. Never invent a named editor, credentials, visits or first-hand experience. (Owner, Dec 14, 2026: 'Justin Samuel' was only a name kept for the site, not a real editor — never use it.)
 - Steak/Ribs/Appetizers pages were merged into the homepage (301s). One full menu lives on the homepage; don't create category or item pages.
 
 ## Price rules
