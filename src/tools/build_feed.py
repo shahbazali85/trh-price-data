@@ -6,7 +6,7 @@ import argparse, csv, json, pathlib, shutil, sys
 
 ap = argparse.ArgumentParser()
 ap.add_argument("out"); ap.add_argument("--verified", required=True)
-ap.add_argument("--stores", default="Read from the official Texas Roadhouse online-ordering menus of 42 restaurants in 32 states (Nov 25 and Dec 7, 2026)")
+ap.add_argument("--stores", default="Read from the official Texas Roadhouse online-ordering menus of 48 restaurants in 38 states (Nov 25, Dec 7 and Dec 14, 2026)")
 a = ap.parse_args()
 root = pathlib.Path(__file__).resolve().parent.parent
 out = pathlib.Path(a.out); (out / "pages").mkdir(parents=True, exist_ok=True)
