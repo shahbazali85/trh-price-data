@@ -1612,6 +1612,14 @@ add_filter( 'wpseo_frontend_presenter_classes', function ( $classes ) {
 		return false === strpos( (string) $c, 'Open_Graph\\Image_Presenter' ) && false === strpos( (string) $c, 'Twitter\\Image_Presenter' );
 	} ) );
 } );
+/* 11e. Drink page (owner request, Dec 14, 2026): keep AdSense "ad intent" links/chips (broken-looking icons, a floating
+ *      "Reserve Tables" button over the sidebar) out of the article text. AdSense settings are not touched. */
+add_filter( 'post_class', function ( $classes ) {
+	if ( is_page( 'texas-roadhouse-drink-menu' ) ) {
+		$classes[] = 'google-anno-skip';
+	}
+	return $classes;
+} );
 add_filter( 'get_avatar', function ( $avatar, $id_or_email ) {
 	if ( is_admin() ) {
 		return $avatar;
