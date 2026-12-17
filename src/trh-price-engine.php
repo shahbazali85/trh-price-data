@@ -2,7 +2,7 @@
 /**
  * Plugin Name: TRH Price Engine
  * Description: One place for every price, calorie count, holiday date and event on the site. Edit a Google Sheet (or upload a CSV) and every page updates itself — no copy-paste. Adds shortcodes, auto holiday dates, Yoast variables, Menu JSON-LD and honest "last updated" dates.
- * Version: 1.8.3
+ * Version: 1.8.4
  * Author: Desire Web Solution
  * Requires PHP: 7.4
  * License: GPLv2 or later
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'TRHPE_VERSION', '1.8.3' );
+define( 'TRHPE_VERSION', '1.8.4' );
 define( 'TRHPE_OPT_ITEMS', 'trhpe_items' );
 define( 'TRHPE_OPT_META', 'trhpe_meta' );
 define( 'TRHPE_OPT_HOLIDAYS', 'trhpe_holidays' );
@@ -438,7 +438,7 @@ add_shortcode( 'trh_table', function ( $atts ) {
 		} elseif ( 'estimate' === $it['status'] ) {
 			$tag = '<span class="trh-tag" title="Estimate — sources differ or only one source">est.</span>';
 		}
-		$h .= '<td class="trh-c trh-num"><span class="trh-price">' . esc_html( trhpe_fmt_price( $it ) ) . '</span>' . $tag . '</td></tr>';
+		$h .= '<td class="trh-c trh-num"><span class="trh-price">' . esc_html( trhpe_fmt_price( $it ) ) . '</span>' . ( '' !== $tag ? ' ' . $tag : '' ) . '</td></tr>';
 	}
 	$h .= '</tbody></table>';
 	if ( '0' !== $a['footer'] ) {
@@ -1695,7 +1695,7 @@ add_action( 'wp_head', function () {
 		. '.trh-menu .trh-table .trh-num{text-align:right;white-space:nowrap}'
 		. '.trh-item{display:block}.trh-note{display:block;font-weight:400;font-size:.82em;color:var(--trh-mute);margin-top:.15em;line-height:1.35}'
 		. '.trh-price{font-weight:700;color:var(--trh-red);font-variant-numeric:tabular-nums}'
-		. '.trh-tag{display:inline-block;margin-left:.35em;font-size:.7em;font-weight:600;color:var(--trh-mute);border:1px solid var(--trh-line);border-radius:999px;padding:0 .45em;vertical-align:middle}'
+		. '.trh-tag{display:inline-block;margin-left:0;font-size:.7em;font-weight:600;color:var(--trh-mute);border:1px solid var(--trh-line);border-radius:999px;padding:0 .45em;vertical-align:middle}'
 		. '.trh-foot{font-size:.8em;color:var(--trh-mute);margin:.5em .2em 0}'
 		/* Defense: other plugins that inject widgets into table rows can't add columns. */
 		. '.trh-menu .trh-table tr>:not(.trh-c){display:none!important}'
