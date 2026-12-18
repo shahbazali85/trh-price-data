@@ -1,0 +1,5 @@
+# Official Texas Roadhouse interactive nutrition menu (nutritionix.com/texas-roadhouse/menu/premium), "Last Updated: 12/17/2026", read Dec 18, 2026 (340 rows).
+# Every non-discontinued item in items.csv with a calorie value was compared to this menu: all matched (no changes). All drink calories in drinks-official-2026-11-19.csv and the Kids Beverages section (0-90 cal) are unchanged.
+# Grilled Chicken Salad is still NOT on the nutrition menu (it is still on the allergen menu). Items with blank calories in items.csv (combo-appetizer, country-vegetable-plate, extra-rolls, extra-honey-cinnamon-butter, family-sized-*, half-gallon/gallon tea or lemonade) have no single calorie value on this menu - unchanged.
+# Spot values read (for audit): Cactus Blossom 2,250; NY Strip 420/640/850; Prime Rib 950/1,110/1,260; Ft. Worth Ribeye 12 oz 960; Grilled Salmon 410/560; Smothered Chicken 330/430; Ranger Rib Basket 550; Minute Maid Lemonade 130; Hi-C Orange 150; flavored lemonades 150; Original Margarita rocks/frozen 10 oz 170/230; The Legend 270.
+id,official_item,calories
