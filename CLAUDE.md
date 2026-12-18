@@ -48,6 +48,6 @@ Commit as Claude with the session attribution lines, push to `main`, then verify
 - No new pages, no slug changes, no title rewrites. Page edits only to fix a clear factual error, batched at most once a week.
 - Dec 14, 2026 owner decision (stricter, overrides the line above): daily runs are READ AND REPORT ONLY — no publishing, no edits, no price/badge/title changes, no Sync now. A factual-fix batch (max one a week) and the Dec 20–22 holiday-hours update each need a separate live owner approval. Phase 2 data stays offline until ~2 weeks after the December core update ends. See src/WORKLOG.md 'READ-AND-REPORT FREEZE'.
 - Data checks can run daily, but don't rebuild/publish pages just to change dates. One date signal per page (the badge); no "re-checked <date>" lines in body text.
-- Never show prices that come from other menu sites. Alcohol prices aren't shown (no official source).
+- Never show prices that come from other menu sites. Alcohol prices only with a named source, date, and one-restaurant/reported wording (e.g. Tasting Table, March 2026); never unsourced, never from competitor menu sites, never presented as chain-wide.
 - Site identity: "Roadhouse Price Guide" (unofficial). Never link the brand's official social accounts as if they were ours; Menu/Offer JSON-LD stays off.
 - Do not click "Request indexing" in Search Console (owner does it).
