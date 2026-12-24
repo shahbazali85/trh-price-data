@@ -1,0 +1,8 @@
+# Raw record, read 2026-12-24 (scheduled read-and-report run). Offline only; not read by the plugin.
+source: Texas Roadhouse verified (blue check) Facebook page, video post
+url: https://www.facebook.com/watch/?v=956734240737293
+posted: "December 16 at 10:09 PM" (no year shown = current year; comments dated 4d/6d ago; Google lists video as "1 week ago") -> 2026-12-16
+caption (verbatim): 'Tis the season for gifting! Give the gift of Legendary. Buy $30, Get $5! Online only. https://www.texasroadhouse.com/gift-cards
+end date / cap / redemption window: not stated
+read method: screenshot (extension may not read facebook.com text); screenshot saved as 2026-12-24-giftcard-facebook-post.png
+cross-check: reviewer agent read https://www.texasroadhouse.com/gift-cards on 2026-12-24 -> no current bonus shown, only "specials typically offered during the holidays"
