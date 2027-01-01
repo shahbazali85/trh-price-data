@@ -1,0 +1,6 @@
+# Official Texas Roadhouse allergen data (Nutritionix Special Diets Menu, "Last Updated: 12/31/2026"), read Jan 1, 2027 (all 9 allergens, filter "All Items", 341 rows - same count as 12/17).
+# Method: https://www.nutritionix.com/texas-roadhouse/menu/special-diets/premium?allergens=milk,eggs,wheat,peanuts,tree_nuts,fish,shellfish,soy,sesame -> filter "All Items"; each row's cells read from the page's own "Contains <allergen>" markers. The 'I agree' tick was not needed.
+# Result vs allergens-2026-11-19.csv + -12-03.csv + -12-17.csv changes: no row changed. Still 0 of 341 rows list peanuts, tree nuts or sesame.
+# Codes: M=milk E=eggs F=fish S=shellfish W=wheat Y=soy. * = selected stores only. none = no listed allergen.
+# Relevant to our Allergens page (all as on the live page): Baked Potato, Sweet Potato, Green Beans, Applesauce, TX Roadhouse BBQ Sauce, Oil & Vinegar, Horseradish, Honey Lime*, Honey French*, Bacon, Charred Jalapenos, soft drinks/tea/lemonade/margaritas = none; Creole Mustard = E; Tartar Sauce = E; Mushrooms (smother topping) = MY; Sauteed Mushrooms side = MY; San Antonio Chicken* = MWY; Grilled Chicken Salad = MWY.
+section,item,contains_2026-12-17,contains_2026-12-31
