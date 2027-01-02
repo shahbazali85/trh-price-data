@@ -1,0 +1,10 @@
+restaurant,url,sun,mon,tue,wed,thu,fri,sat
+# Store hours as listed on the official texasroadhouse.com location pages, read Sat Jan 2, 2027 (~18:00 PKT = ~8 AM ET) in Chrome, one page ~12 s apart, no blocks. Same 5 stores as 2026-12-08-hours.csv and 2026-12-26-hours.csv. No page mentions holiday or special hours.
+# All 5 are identical to the Dec 8, 2026 read. The Dec 26 changes (Orlando, West Dallas, York: Thursday close 8 PM, earlier Mon-Thu opening) are gone, so they were holiday-week hours (New Year's Eve, Thu Dec 31).
+# Phoenix page now names the store 'Phoenix (N. 75th Ave.)', 1616 N. 75th Avenue (same URL/store as 'Phoenix (West)'). Orlando URL still /locations/479-orlando-airportfl (page 'Orlando (Lee Vista)', 6372 S. Semoran Blvd.).
+# Sized-steak modifiers (/api/olo/products/27735651/modifiers, Shively KY sirloin) after opening the homepage = 403 Cloudflare HTML (fourth Saturday running); stopped, no other store tried.
+"Louisville (St. Matthews), KY",https://www.texasroadhouse.com/locations/13-louisville2ky,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-10:30 PM,11:00 AM-10:30 PM
+"Orlando (Lee Vista), FL",https://www.texasroadhouse.com/locations/479-orlando-airportfl,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
+"Phoenix (West), AZ",https://www.texasroadhouse.com/locations/110-phoenix-waz,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
+"West Dallas, TX",https://www.texasroadhouse.com/locations/west-dallas,11:00 AM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-10:00 PM,4:00 PM-11:00 PM,11:00 AM-11:00 PM
+"York, PA",https://www.texasroadhouse.com/locations/114-yorkpa,11:00 AM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,3:00 PM-10:00 PM,11:00 AM-11:00 PM,11:00 AM-11:00 PM
